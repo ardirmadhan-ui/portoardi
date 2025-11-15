@@ -1,0 +1,55 @@
+/* ====== GENERAL ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fafafa;
+  color: #333;
+  scroll-behavior: smooth;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== NAVBAR ====== */
+.navbar .nav-link {
+  margin: 0 10px;
+  color: #333 !important;
+  transition: 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #0d6efd !important;
+}
+
+/* ====== PROJECT CARDS ====== */
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* gambar card */
+.card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* ====== PROJECT SECTION CENTER ====== */
+#projects-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* ====== FOOTER STICKY ====== */
+footer {
+  margin-top: auto;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  padding: 15px 0;
+  text-align: center;
+}
